@@ -10,7 +10,7 @@
   overlay.id = 'age-gate-overlay';
   overlay.innerHTML = `
     <div class="age-gate-box">
-      <div class="age-gate-logo">SHIBARI·NOIR</div>
+      <div class="age-gate-logo">LACE &amp; RUIN</div>
       <p class="age-gate-text">
         Цей сайт містить художню оголену та еротичну фотографію (fine art nude, shibari).
         Контент призначений виключно для повнолітніх відвідувачів.

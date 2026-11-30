@@ -53,7 +53,7 @@ function cldOptimize(url, width, watermark) {
   if (typeof url !== 'string' || !url.includes('/upload/')) return url;
   let transform = `f_auto,q_auto,w_${width}`;
   if (watermark) {
-    transform += `/l_text:Arial_16_bold:SHIBARI%C2%B7NOIR,co_rgb:C9A96E,o_45/fl_layer_apply,g_south_east,x_12,y_12`;
+    transform += `/l_text:Arial_16_bold:LACE%C2%B7RUIN,co_rgb:C9A96E,o_45/fl_layer_apply,g_south_east,x_12,y_12`;
   }
   return url.replace('/upload/', `/upload/${transform}/`);
 }
