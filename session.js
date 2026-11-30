@@ -8,12 +8,12 @@ const id = urlParams.get('id');
 
   if (!session) {
     document.getElementById('session-title').textContent = 'Сесію не знайдено';
-    document.getElementById('page-title').textContent = 'Не знайдено | Dark Shibari';
+    document.getElementById('page-title').textContent = 'Не знайдено | Lace & Ruin';
     return;
   }
 
   document.getElementById('session-title').textContent = session.title;
-  document.getElementById('page-title').textContent = `${session.title} | Dark Shibari`;
+  document.getElementById('page-title').textContent = `${session.title} | Lace & Ruin`;
 
   // Structured data для Google (виконує JS при індексації, на відміну від Telegram/Facebook)
   const ldScript = document.createElement('script');
@@ -23,7 +23,7 @@ const id = urlParams.get('id');
     '@type': 'ImageGallery',
     'name': session.title,
     'url': window.location.href,
-    'author': { '@type': 'Person', 'name': 'SHIBARI·NOIR' },
+    'author': { '@type': 'Person', 'name': 'LACE & RUIN' },
     'image': [...(session.photos || []), ...(session.groups || []).flatMap(g => g.photos || [])].slice(0, 10)
   });
   document.head.appendChild(ldScript);
