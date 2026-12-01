@@ -1,0 +1,67 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=(), payment=()"
+        },
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=63072000"
+        },
+        {
+          "key": "Content-Security-Policy-Report-Only",
+          "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://*.sendpulse.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://*.sendpulse.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: blob: https://res.cloudinary.com https://*.sendpulse.com; media-src 'self' blob: https://res.cloudinary.com; connect-src 'self' https://*.sendpulse.com; frame-src https://*.sendpulse.com; object-src 'none'; base-uri 'self'; form-action 'self' https://*.sendpulse.com; frame-ancestors 'self'"
+        }
+      ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/session",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "(?<id>.+)"
+        }
+      ],
+      "destination": "/s/:id",
+      "permanent": true
+    },
+    {
+      "source": "/session.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "(?<id>.+)"
+        }
+      ],
+      "destination": "/s/:id",
+      "permanent": true
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/s/:id",
+      "destination": "/session.html"
+    }
+  ]
+}
