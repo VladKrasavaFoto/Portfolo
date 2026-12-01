@@ -59,7 +59,7 @@
   <nav id="main-nav">
     <a href="#portfolio">Фотосесії</a>
     <a href="#about">Про мене</a>
-    <a href="models.html">Для моделей</a>
+    <a href="/models">Для моделей</a>
     <a href="#contact">Контакт</a>
   </nav>
   <button class="nav-toggle" id="nav-toggle" aria-label="Меню">☰</button>
@@ -129,7 +129,7 @@
     grid.innerHTML = entries.map(([sid, s]) => {
       const cover = s.cover || (s.photos && s.photos[0]) || '';
       return `
-        <a href="session.html?id=${encodeURIComponent(sid)}" class="session-card">
+        <a href="/session?id=${encodeURIComponent(sid)}" class="session-card">
           <img src="${cldOptimize(cover, 700)}" alt="${s.title}" loading="lazy">
           <div class="session-title">${s.title}</div>
         </a>
