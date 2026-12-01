@@ -61,7 +61,7 @@
   "rewrites": [
     {
       "source": "/s/:id",
-      "destination": "/session.html"
+      "destination": "/session"
     }
   ]
 }
