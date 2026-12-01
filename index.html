@@ -129,7 +129,7 @@
     grid.innerHTML = entries.map(([sid, s]) => {
       const cover = s.cover || (s.photos && s.photos[0]) || '';
       return `
-        <a href="/session?id=${encodeURIComponent(sid)}" class="session-card">
+        <a href="/s/${encodeURIComponent(sid)}" class="session-card">
           <img src="${cldOptimize(cover, 700)}" alt="${s.title}" loading="lazy">
           <div class="session-title">${s.title}</div>
         </a>

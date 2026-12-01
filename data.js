@@ -15,7 +15,7 @@ function manifestRawUrl() {
   // Читаємо з власного домену сайту (Vercel), а не з GitHub raw CDN —
   // так швидше й без зайвого кешування на боці GitHub.
   // ?t=... обходить кеш браузера, щоб сайт завжди бачив свіжі дані.
-  return `manifest.json?t=${Date.now()}`;
+  return `/manifest.json?t=${Date.now()}`;
 }
 
 async function fetchManifest() {

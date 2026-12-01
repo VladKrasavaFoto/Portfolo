@@ -1,6 +1,9 @@
 // session.js
+// Адреса сесії: /s/<id> (красива) або старий ?id=<id> (Vercel перенаправляє його на /s/<id>)
 const urlParams = new URLSearchParams(window.location.search);
-const id = urlParams.get('id');
+const pathMatch = window.location.pathname.match(/^\/s\/([^/]+)/);
+const id = pathMatch ? decodeURIComponent(pathMatch[1]) : urlParams.get('id');
+const canonicalUrl = `https://lucida.pp.ua/s/${encodeURIComponent(id || '')}`;
 
 (async () => {
   const manifest = await fetchManifest();
@@ -15,6 +18,13 @@ const id = urlParams.get('id');
   document.getElementById('session-title').textContent = session.title;
   document.getElementById('page-title').textContent = `${session.title} | Lace & Ruin`;
 
+  // Канонічна адреса та og:url — щоб Google й месенджери бачили одну красиву адресу
+  let canonical = document.querySelector('link[rel="canonical"]');
+  if (!canonical) { canonical = document.createElement('link'); canonical.rel = 'canonical'; document.head.appendChild(canonical); }
+  canonical.href = canonicalUrl;
+  const ogUrl = document.querySelector('meta[property="og:url"]');
+  if (ogUrl) ogUrl.setAttribute('content', canonicalUrl);
+
   // Structured data для Google (виконує JS при індексації, на відміну від Telegram/Facebook)
   const ldScript = document.createElement('script');
   ldScript.type = 'application/ld+json';
@@ -22,7 +32,7 @@ const id = urlParams.get('id');
     '@context': 'https://schema.org',
     '@type': 'ImageGallery',
     'name': session.title,
-    'url': window.location.href,
+    'url': canonicalUrl,
     'author': { '@type': 'Person', 'name': 'LACE & RUIN' },
     'image': [...(session.photos || []), ...(session.groups || []).flatMap(g => g.photos || [])].slice(0, 10)
   });
