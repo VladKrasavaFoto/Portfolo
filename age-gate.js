@@ -10,6 +10,7 @@
   overlay.id = 'age-gate-overlay';
   overlay.innerHTML = `
     <div class="age-gate-box">
+      <img src="logo-mark.webp" alt="" class="age-gate-mark">
       <div class="age-gate-logo">LACE &amp; RUIN</div>
       <p class="age-gate-text">
         Цей сайт містить художню оголену та еротичну фотографію (fine art nude, shibari).
@@ -39,6 +40,7 @@
       max-width: 520px;
       text-align: center;
     }
+    .age-gate-mark { width: 120px; height: 120px; margin-bottom: 1.2rem; }
     .age-gate-logo {
       font-family: 'Cormorant Garamond', Georgia, serif;
       font-size: clamp(1.8rem, 6vw, 2.4rem);

@@ -60,12 +60,25 @@ header.scrolled {
 }
 
 .logo {
+  display:inline-flex;
+  align-items:center;
+  gap:0.7rem;
   font-family:'Cormorant Garamond',serif;
   font-size:clamp(1.8rem,5vw,2.3rem);
   font-weight:700;
   letter-spacing:0.15em;
   color:#c9a96e;
   text-decoration:none;
+}
+
+.logo-mark {
+  height:clamp(2.4rem,7vw,2.9rem);
+  width:auto;
+  flex-shrink:0;
+}
+
+@media (max-width:480px) {
+  .logo { font-size:1.35rem; gap:0.5rem; letter-spacing:0.1em; }
 }
 
 nav a {
