@@ -54,3 +54,16 @@ window.addEventListener('scroll', () => {
 
   sections.forEach(s => observer.observe(s));
 })();
+
+// Клік по лого на головній: плавно нагору, без "#" в адресі
+(() => {
+  const logo = document.querySelector('a.logo');
+  if (!logo) return;
+  logo.addEventListener('click', (e) => {
+    if (location.pathname === '/' || location.pathname === '/index') {
+      e.preventDefault();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      history.replaceState(null, '', location.pathname + location.search);
+    }
+  });
+})();
