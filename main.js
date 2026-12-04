@@ -10,16 +10,21 @@ window.addEventListener('scroll', () => {
   const overlay = document.getElementById('nav-overlay');
   if (!toggle || !nav || !overlay) return; // на цій сторінці немає nav (напр. session.html)
 
+  toggle.setAttribute('aria-expanded', 'false');
+  toggle.setAttribute('aria-controls', 'main-nav');
+
   function openNav() {
     nav.classList.add('nav-open');
     overlay.classList.add('active');
     toggle.textContent = '✕';
+    toggle.setAttribute('aria-expanded', 'true');
   }
 
   function closeNav() {
     nav.classList.remove('nav-open');
     overlay.classList.remove('active');
     toggle.textContent = '☰';
+    toggle.setAttribute('aria-expanded', 'false');
   }
 
   toggle.addEventListener('click', () => {
