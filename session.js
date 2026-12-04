@@ -51,8 +51,8 @@ const canonicalUrl = `https://lucida.pp.ua/s/${encodeURIComponent(id || '')}`;
   ];
 
   function renderGallery(items, galleryEl, indexOffset) {
-    // Мало елементів (1–3) — по центру, а не збоку
-    galleryEl.classList.toggle('few', items.length >= 1 && items.length <= 3);
+    // Один елемент — по центру, а не збоку
+    galleryEl.classList.toggle('few', items.length === 1);
     galleryEl.style.setProperty('--n', items.length);
     items.forEach((src, localIndex) => {
       const globalIndex = indexOffset + localIndex;
