@@ -76,7 +76,6 @@ const canonicalUrl = `https://lucida.pp.ua/s/${encodeURIComponent(id || '')}`;
         probe.src = src;
 
         probe.onloadedmetadata = () => {
-          if (probe.videoWidth / probe.videoHeight > 1.35) item.classList.add('horizontal');
           item.innerHTML = `
             <div class="video-thumb">
               <img src="${posterSrc}" alt="${session.title}" loading="lazy">
