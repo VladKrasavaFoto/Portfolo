@@ -342,6 +342,7 @@ h2::after {
 .contact-links {
   font-size:1.45rem;
   margin:2.5rem 0;
+  text-align:center;
 }
 
 .contact-links a {
