@@ -91,6 +91,11 @@ h1 {
   align-items: start;           /* Важливо! */
 }
 
+.gallery.single {
+  grid-template-columns: minmax(0, 420px);
+  justify-content: center;
+}
+
 .gallery-item {
   overflow: hidden;
   border-radius: 8px;
