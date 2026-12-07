@@ -84,7 +84,8 @@ h1 {
 
 .gallery {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); /* 260: на екрані ~1370px виходить 4 колонки, щоб 2 горизонтальних стояли в ряд */
+  grid-auto-flow: dense;                /* вертикальні фото заповнюють діри біля горизонтальних */
   gap: 1.8rem;
   max-width: 1900px;
   margin: 0 auto;
