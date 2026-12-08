@@ -58,6 +58,9 @@ window.addEventListener('scroll', () => {
   }, { threshold: 0.15 });
 
   sections.forEach(s => observer.observe(s));
+
+  // Страховка: якщо спостерігач чомусь не спрацював — через 4 с показуємо все
+  setTimeout(() => sections.forEach(s => s.classList.add('revealed')), 4000);
 })();
 
 // Клік по лого на головній: плавно нагору, без "#" в адресі

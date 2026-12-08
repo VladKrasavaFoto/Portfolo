@@ -128,8 +128,12 @@ const canonicalUrl = `https://lucida.pp.ua/s/${encodeURIComponent(id || '')}`;
 
     const title = document.createElement('h2');
     title.className = 'section-title';
-    title.textContent = group.title || '';
-    section.appendChild(title);
+    // Назва з самих цифр (напр. «1») нічого не каже глядачу — не показуємо
+    const groupTitle = (group.title || '').trim();
+    if (groupTitle && !/^\d+$/.test(groupTitle)) {
+      title.textContent = groupTitle;
+      section.appendChild(title);
+    }
 
     const grid = document.createElement('div');
     grid.className = 'gallery';
