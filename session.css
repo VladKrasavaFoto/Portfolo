@@ -32,6 +32,9 @@ header {
 }
 
 .logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
   font-family: 'Cormorant Garamond', serif;
   font-size: 1.9rem;
   font-weight: 700;
@@ -293,4 +296,14 @@ h1 {
 @media (max-width: 600px) {
   #prev { left: -50px; }
   #next { right: -50px; }
+}
+
+.logo-mark {
+  height: clamp(2.4rem, 7vw, 2.9rem);
+  width: auto;
+  flex-shrink: 0;
+}
+
+@media (max-width: 480px) {
+  .logo { font-size: 1.35rem; gap: 0.5rem; letter-spacing: 0.1em; }
 }

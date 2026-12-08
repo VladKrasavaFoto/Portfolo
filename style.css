@@ -214,7 +214,7 @@ h1 {
 }
 
 /* Секції */
-section { padding:12vh 6% 14vh; }
+section { padding:clamp(3.5rem,8vh,6rem) 6% clamp(4rem,9vh,7rem); }
 
 .reveal {
   opacity: 0;
@@ -231,7 +231,7 @@ h2 {
   font-family:'Cormorant Garamond',serif;
   font-size:clamp(2.4rem,7vw,3.6rem);
   text-align:center;
-  margin-bottom:5rem;
+  margin-bottom:3.5rem;
   color:#c9a96e;
   letter-spacing:0.25em;
   position:relative;
