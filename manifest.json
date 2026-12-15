@@ -23,6 +23,20 @@
           ]
         }
       ]
+    },
+    "2": {
+      "title": "Аня\\тая",
+      "cover": "https://res.cloudinary.com/dufkhpzeg/image/upload/v1797346390/sessions/2/ab3jbrtni7pjekemv21z.jpg",
+      "photos": [
+        "https://res.cloudinary.com/dufkhpzeg/image/upload/v1797346390/sessions/2/ab3jbrtni7pjekemv21z.jpg",
+        "https://res.cloudinary.com/dufkhpzeg/image/upload/v1797346391/sessions/2/nv5b5h9rfelrlwldg9sr.jpg",
+        "https://res.cloudinary.com/dufkhpzeg/image/upload/v1797346392/sessions/2/uipnt3rmux14nvyphmll.jpg",
+        "https://res.cloudinary.com/dufkhpzeg/image/upload/v1797346393/sessions/2/c3melegzbvunejvulow9.jpg",
+        "https://res.cloudinary.com/dufkhpzeg/image/upload/v1797346394/sessions/2/gqkhmgs8cwzbts2ynbvm.jpg",
+        "https://res.cloudinary.com/dufkhpzeg/image/upload/v1797346394/sessions/2/hhddexxmqsbtxc9tuzhi.jpg"
+      ],
+      "backstage": [],
+      "groups": []
     }
   },
   "testimonials": []
